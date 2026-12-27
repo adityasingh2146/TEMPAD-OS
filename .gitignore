@@ -1,0 +1,31 @@
+# Build outputs & binaries
+build/
+target/
+*.apk
+*.aab
+*.exe
+*.dll
+*.pdb
+*.obj
+*.class
+*.dex
+
+# Signing keys & local secrets (DO NOT COMMIT)
+debug.keystore
+*.keystore
+*.jks
+.env
+.env.*
+secrets.*
+local.properties
+
+# Device dumps & raw logs
+tab_packages.txt
+*.log
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

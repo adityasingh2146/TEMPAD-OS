@@ -1,0 +1,14 @@
+// Replace ONLY lines 830-835 in MainActivity.java (inside buildDeckView()),
+// stopping BEFORE "// Command Log Line" so deckAckView, updateDeckReadout(),
+// sv.addView(col), and return sv remain intact.
+
+        // Row 2 & 3: Workstation, YouTube & Assistant Hooks
+        col.addView(makeText("WORKSTATION & ASSISTANT HOOKS", 10, TEXT_MUTED, true), marginBottomParams(4));
+        col.addView(deckRow(
+                new String[]{"VS CODE", "TERMINAL", "YOUTUBE"},
+                new String[]{"OPEN_VSCODE", "OPEN_TERM", "OPEN_YT"},
+                AMBER), marginBottomParams(8));
+        col.addView(deckRow(
+                new String[]{"JARVIS", "LOCK PC"},
+                new String[]{"JARVIS", "LOCK_PC"},
+                RED_URGENT), marginBottomParams(10));
